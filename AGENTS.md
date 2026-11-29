@@ -9,8 +9,8 @@ Run npm run check, npm test and archive/clean-consumer checks for a release. Tes
 Use signed Conventional Commits and a codex/ feature branch after the initial empty repository seed. Muse Code reviews the complete release change before pushing. Keep GitHub Actions disabled. Record actual local checks and review evidence; do not claim npm provenance for a local build.
 
 Keep the public HTTP/OpenAPI, MCP, SDK and skills coordinated. Every new capability
-or behavior change requires an impact check in nikolay/liquidate, namegarage/sdk
-and namegarage/skills, matching release.json metadata, component semantic-version
+or behavior change requires an impact check in the private website repository,
+namegarage/sdk and namegarage/skills, matching release.json metadata, component semantic-version
 decisions, exact alias pins, a separate Developers changelog entry and an engineering
 Dev blog post. Update each affected repository; record compatibility reasons for
 unchanged components. Run the central tools/check_public_release.py with explicit
