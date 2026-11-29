@@ -1,0 +1,19 @@
+AGENTS.md
+  s_1abd76fe358702::t_845145d3826ef9 12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "59fe4846ddf8a8b84ba7270b96ba81bc5b10bfd5",
+  "prompts": {},
+  "sessions": {
+    "s_1abd76fe358702": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "090b3dcb-fd9c-44b3-b6d2-ec9d2d4f7761",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nikolay Kolev <nikolay@users.noreply.github.com>"
+    }
+  }
+}
