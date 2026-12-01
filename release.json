@@ -1,12 +1,12 @@
 {
-  "id": "2026-11-26-structured-data-additions",
+  "id": "2026-11-28-card-purchase-agreements",
   "components": {
     "api": "1.3.0",
     "mcp": "1.3.1",
     "sdk": "0.3.2",
     "skill": "1.3.2",
     "a2a": "1.0.0",
-    "website": "1.8.11",
+    "website": "1.8.12",
     "ucp": "1.0.0",
     "utcp": "1.0.0"
   },
@@ -39,10 +39,10 @@
   "compatibility": {
     "api": "HTTP API 1.3.0 keeps the public routes, fields, and admission limits.",
     "mcp": "MCP 1.3.1 keeps the four public read-only tools and their schemas.",
-    "sdk": "SDK 0.3.2 and both compatibility aliases retain their published packages and exact pins. Their catalog requests do not read page JSON-LD.",
+    "sdk": "SDK 0.3.2 and both compatibility aliases retain their published packages and exact pins.",
     "skill": "Catalog skill 1.3.2 retains its published bytes and existing install command.",
     "a2a": "A2A 1.0.0 retains its selection skill, discovery, and endpoint.",
-    "website": "Website 1.8.11 adds the sale price's start, end and list price to a domain's Product offer while a sitewide sale lowers that price, describes make-offer domains as Products without an offer, and describes the API reference as a TechArticle about the public WebAPI. Catalog responses, the OpenAPI document and checkout pricing are unchanged.",
+    "website": "Website 1.8.12 adds a signed purchase agreement for card payments, signed by both parties before the payment. The public catalog API, its routes and its structured data stay the same; the site's own _catalog.json file gains an nb flag for NameBright names.",
     "ucp": "UCP 1.0.0 retains the installed signed peer, catalog operations, and admission settings.",
     "utcp": "UTCP manual 1.0.0 retains its published document and four read-only call templates."
   },
