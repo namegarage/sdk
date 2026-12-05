@@ -1,0 +1,19 @@
+release.json
+  s_98a1d92c8b9432::t_be7ecde0870a6a 2,9,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f2bbbaa40100c17e07125fb1681c33ba3909a9f0",
+  "prompts": {},
+  "sessions": {
+    "s_98a1d92c8b9432": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3fdd236a-ccd3-4d09-af8b-e96df7813b25",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nikolay Kolev <nikolay@users.noreply.github.com>"
+    }
+  }
+}
