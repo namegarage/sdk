@@ -1,12 +1,12 @@
 {
-  "id": "2026-11-28-card-purchase-agreements",
+  "id": "2026-12-05-browser-email-verification",
   "components": {
     "api": "1.3.0",
     "mcp": "1.3.1",
     "sdk": "0.3.2",
     "skill": "1.3.2",
     "a2a": "1.0.0",
-    "website": "1.8.12",
+    "website": "1.9.0",
     "ucp": "1.0.0",
     "utcp": "1.0.0"
   },
@@ -42,7 +42,7 @@
     "sdk": "SDK 0.3.2 and both compatibility aliases retain their published packages and exact pins.",
     "skill": "Catalog skill 1.3.2 retains its published bytes and existing install command.",
     "a2a": "A2A 1.0.0 retains its selection skill, discovery, and endpoint.",
-    "website": "Website 1.8.12 adds a signed purchase agreement for card payments, signed by both parties before the payment. The public catalog API, its routes and its structured data stay the same; the site's own _catalog.json file gains an nb flag for NameBright names.",
+    "website": "Website 1.9.0 adds browser verification to eligible sign-in forms. Emailed codes remain available. The public catalog interfaces retain their existing versions.",
     "ucp": "UCP 1.0.0 retains the installed signed peer, catalog operations, and admission settings.",
     "utcp": "UTCP manual 1.0.0 retains its published document and four read-only call templates."
   },
