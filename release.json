@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-09-search-for-agents",
+  "id": "2026-12-10-mcp-catalog-extensions",
   "components": {
     "api": "1.3.0",
-    "mcp": "1.3.1",
+    "mcp": "1.4.0",
     "sdk": "0.3.2",
     "skill": "1.3.2",
     "a2a": "1.0.0",
@@ -38,11 +38,11 @@
   ],
   "compatibility": {
     "api": "HTTP API 1.3.0 keeps the public routes, fields, and admission limits.",
-    "mcp": "MCP 1.3.1 keeps the four public read-only tools and their schemas.",
+    "mcp": "MCP 1.4.0 adds Skills, Resources, Server Cards and an interactive comparison. All four tools retain their input schemas and text results.",
     "sdk": "SDK 0.3.2 and both compatibility aliases retain their published packages and exact pins.",
     "skill": "Catalog skill 1.3.2 retains its published bytes and existing install command.",
     "a2a": "A2A 1.0.0 retains its selection skill, discovery, and endpoint.",
-    "website": "Website 1.10.0 adds Cloudflare site search at /.well-known/search. The endpoint returns passages from indexed public pages. The existing catalog search continues to check live inventory.",
+    "website": "Website 1.10.0 advertises the canonical Server Card, documents in-chat comparisons, and retains the earlier discovery URLs.",
     "ucp": "UCP 1.0.0 retains the installed signed peer, catalog operations, and admission settings.",
     "utcp": "UTCP manual 1.0.0 retains its published document and four read-only call templates."
   },
