@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-09-search-for-agents",
+  "id": "2026-12-10-mcp-catalog-extensions",
   "components": {
     "api": "1.3.0",
-    "mcp": "1.3.1",
+    "mcp": "1.4.0",
     "sdk": "0.3.2",
     "skill": "1.3.2",
     "a2a": "1.0.0",
-    "website": "1.10.0",
+    "website": "1.11.0",
     "ucp": "1.0.0",
     "utcp": "1.0.0"
   },
@@ -38,11 +38,11 @@
   ],
   "compatibility": {
     "api": "HTTP API 1.3.0 keeps the public routes, fields, and admission limits.",
-    "mcp": "MCP 1.3.1 keeps the four public read-only tools and their schemas.",
+    "mcp": "MCP 1.4.0 serves the catalog skill, a Server Card, and a comparison view attached to search_domains, suggest_alternatives, and get_purchase_options. All four read-only tools retain their schemas, text results, and structured content.",
     "sdk": "SDK 0.3.2 and both compatibility aliases retain their published packages and exact pins.",
-    "skill": "Catalog skill 1.3.2 retains its published bytes and existing install command.",
+    "skill": "Catalog skill 1.3.2 retains its published bytes and install command. Reading SKILL.md over MCP returns the same bytes.",
     "a2a": "A2A 1.0.0 retains its selection skill, discovery, and endpoint.",
-    "website": "Website 1.10.0 adds Cloudflare site search at /.well-known/search. The endpoint returns passages from indexed public pages. The existing catalog search continues to check live inventory.",
+    "website": "Website 1.11.0 advertises /api/mcp/server-card and documents in-chat comparisons. Earlier discovery URLs remain supported. Site search at /.well-known/search rolls out separately and is outside the scope of this release.",
     "ucp": "UCP 1.0.0 retains the installed signed peer, catalog operations, and admission settings.",
     "utcp": "UTCP manual 1.0.0 retains its published document and four read-only call templates."
   },
