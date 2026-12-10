@@ -1,0 +1,19 @@
+release.json
+  s_96b1aea7a7857c::t_4b10efd2ce9505 9,41,43,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e0345f79fd17d21d7b93480cbfec77b1715decd0",
+  "prompts": {},
+  "sessions": {
+    "s_96b1aea7a7857c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ee8-c251-7041-8aad-6267daf9d065",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nikolay Kolev <nikolay@users.noreply.github.com>"
+    }
+  }
+}
