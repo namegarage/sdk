@@ -1,0 +1,19 @@
+release.json
+  s_faa2d7bd3d1e33::t_9c858570250acb 40-41,43,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c2be0c114eb894f9ca7ae7b3d5c17bf7b77a745f",
+  "prompts": {},
+  "sessions": {
+    "s_faa2d7bd3d1e33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b49b-3539-7033-a1e9-4c5340a89de9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Nikolay Kolev <nikolay@users.noreply.github.com>"
+    }
+  }
+}
