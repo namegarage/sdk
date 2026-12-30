@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-15-funding-resolution-return-receipts",
+  "id": "2026-12-27-private-agreement-access",
   "components": {
     "api": "1.3.0",
     "mcp": "1.3.1",
@@ -37,14 +37,14 @@
     }
   ],
   "compatibility": {
-    "api": "HTTP API 1.3.0 keeps the public routes, fields, and admission limits.",
-    "mcp": "MCP 1.3.1 keeps the four public read-only tools and their schemas.",
-    "sdk": "SDK 0.3.2 and both compatibility aliases retain their published packages and exact pins.",
-    "skill": "Catalog skill 1.3.2 retains its published bytes and existing install command.",
-    "a2a": "A2A 1.0.0 retains its selection skill, discovery, and endpoint.",
-    "website": "The upcoming Website 1.10.1 release keeps the public HTTP and MCP contracts unchanged. The published SDK 0.3.2 and catalog skill 1.3.2 remain compatible. No client upgrade is required.",
-    "ucp": "UCP 1.0.0 retains the installed signed peer, catalog operations, and admission settings.",
-    "utcp": "UTCP manual 1.0.0 retains its published document and four read-only call templates."
+    "api": "HTTP API 1.3.0 keeps its documented routes, request parameters and response fields. The upcoming purchase-email confirmation step changes only the website.",
+    "mcp": "MCP 1.3.1 keeps its four anonymous read-only tools and their schemas. The upcoming website update requires no change to catalog tool calls.",
+    "sdk": "SDK 0.3.2 and its two compatibility packages keep their published methods, types and exact version pins. Existing catalog clients remain compatible.",
+    "skill": "Catalog skill 1.3.2 keeps its read-only instructions and SDK 0.3.2 installation commands. The upcoming website update requires no skill update.",
+    "a2a": "A2A 1.0.0 keeps its read-only domain selection service, published discovery document and endpoint.",
+    "website": "The upcoming Website 1.10.1 release will ask buyers to confirm the purchase email before opening a private agreement. Existing purchase links will let buyers confirm again and return to a signed record. Email confirmation does not sign an agreement or authorize payment.",
+    "ucp": "UCP 1.0.0 keeps its published signed requests, catalog search, lookup and buyer links, with the same operation and request formats.",
+    "utcp": "UTCP manual 1.0.0 keeps its published document and four read-only HTTP call templates."
   },
   "skill_sha256": "67a5ea33dda4a45d9744eae3097562578c82398cf3ad96478092774de94129f5",
   "ucp": {
